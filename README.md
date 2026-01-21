@@ -63,33 +63,22 @@ vehicle_plate_recognition/
 ├── registered_plates.txt # Kayıtlı plakalar
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ## Kod Açıklaması
 
 | Görsel | Açıklama |
 |-------|----------|
-| ![](assets/train.png) | **Veriler**  
-data.yaml dosyasında veri sınıflandırması yapıldı |
-| ![](assets/train.png) | **Eğitim**  
-Pretrained edilmemiş Yolo mimarisi 30 epoch çalıştırıldı ve şu sonuçlar elde edildi:
-    Genel başarı oranı: %96.3
-    Sınıf bazlı başarı oranları:
-        Kamyon için %96.8, Plaka için %96.2  
-ilk başta 16 olarak ayarlanan patch sayısı eğitim süresini kısaltmak için 64 e çıkartıldı.|
-| ![](assets/ocr.png) | **OCR ayarları**  
-- resize ile plaka boyutları okunabilir ölçekte büyütüldü,
-- renk bilgisi ocr için gereksiz olduğundan kontrast eklendi,
-- blur ile gürültü engelleme amaçlandı,
-- sabit threshold yerine adaptif threshold gaussian kullanılarak ışık değişimlerinin sonucu olumsuz etkilemesi engellenmeye çalışıldı. |
-
+| ![](assets/train.png) | data.yaml dosyasında veri sınıflandırması yapıldı. |
+|||
+| ![](assets/train.png) | Pretrained edilmemiş Yolo mimarisi 30 epoch çalıştırıldı ve şu sonuçlar elde edildi:     Genel başarı oranı: %96.3, Kamyon için %96.8, Plaka için %96.2. ilk başta 16 olarak ayarlanan patch sayısı eğitim süresini kısaltmak için 64 e çıkartıldı.|
+|||
+| ![](assets/ocr.png) | resize ile plaka boyutları okunabilir ölçekte büyütüldü, renk bilgisi ocr için gereksiz olduğundan kontrast eklendi, blur ile gürültü engelleme amaçlandı, sabit threshold yerine adaptif threshold gaussian kullanılarak ışık değişimlerinin sonucu olumsuz etkilemesi engellenmeye çalışıldı. | 
 
 
 ## Görseller
 
-![](assets/1.png)
----
 ![](assets/2.png)
 ---
 ![](assets/3.png)
